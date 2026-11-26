@@ -1,0 +1,9 @@
+# database credentials: never commit
+.env
+*.env
+# large data files (re-create them by running the scripts)
+01_Database_Exploration/transaction_data_raw.csv
+02_Data_Cleaning/cleaned_transactions.csv
+02_Data_Cleaning/basket_matrix_uk.csv
+__pycache__/
+.ipynb_checkpoints/

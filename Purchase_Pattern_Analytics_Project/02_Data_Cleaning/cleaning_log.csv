@@ -1,0 +1,13 @@
+step,category,action,rows_before,rows_after,rows_affected,reason
+1,Inconsistency,Drop rows broken during export,520805,520803,2,"Field values spilled into the wrong columns, so Quantity/Price/Date/Country could not be read."
+2,Missing values,Drop rows with no Itemname,520803,519360,1443,A basket row without a product cannot be used in market basket analysis.
+3,Inconsistency,"Standardise product names (trim, single spaces, upper case): 4184 -> 4159 unique names",519360,519360,0,"21,693 rows had inconsistent spacing; the same product was counted as different items."
+4,Inconsistency,"Spell out country codes (RSA, USA)",519360,519360,0,237 rows used abbreviations while other rows use full names.
+5,Inconsistency,Drop exact duplicate rows,519360,514068,5292,Identical rows are repeated entries.
+6,Inconsistency,"Drop non-product lines (postage, fees, adjustments, stock notes)",514068,511435,2633,"They are not products customers chose, and postage would appear to go with everything."
+7,Inconsistency,Drop Quantity <= 0 or Price <= 0,511435,510809,626,Returns and write-offs are not purchases; zero prices are free stock adjustments.
+8,Inconsistency,Drop bills with a letter in the number (accounting adjustments),510809,510809,0,"Bill numbers starting with a letter are bad-debt adjustments, not sales."
+9,Missing values,Keep rows with missing CustomerID and add flag column 'CustomerID_missing',510809,510809,0,"130,517 rows have no customer. Dropping them would lose valid baskets."
+10,Outliers,Cap Quantity at the 99.9th percentile (468 units),510809,510809,0,"510 rows had a larger quantity (maximum before capping: 80,995)."
+11,Outliers,Cap Price at the 99.9th percentile (33.29),510809,510809,0,501 rows had a higher unit price (maximum before capping: 649.50).
+12,Inconsistency,Use one timestamp per bill (earliest line),510809,510809,0,41 bills had lines with slightly different timestamps.

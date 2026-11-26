@@ -1,0 +1,3 @@
+column,iqr_lower_fence,iqr_upper_fence,iqr_outliers,iqr_outlier_pct,zscore_gt_3,min,max
+Quantity,-12.5,23.5,55187,10.6,535,-9600.0,80995.0
+Price,-3.07,8.45,36834,7.07,665,-11062.06,13541.33

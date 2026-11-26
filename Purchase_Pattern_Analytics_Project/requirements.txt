@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+networkx
+tabulate
+streamlit
+# optional: used only to cross-check my Apriori implementation, and for the MySQL export script
+mlxtend
+sqlalchemy
+pymysql
+jupyter

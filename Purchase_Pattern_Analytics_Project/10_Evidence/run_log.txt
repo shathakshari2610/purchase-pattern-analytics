@@ -1,0 +1,30 @@
+Pipeline run log, generated 2026-11-26 10:00 UTC
+python Python 3.12.3
+
+=== python 01_Database_Exploration/dataset_overview.py ===
+written
+
+=== python 02_Data_Cleaning/data_cleaning.py ===
+Raw rows: 520805
+Basket matrix: (17849, 301)
+{'raw_rows': 520805, 'clean_rows': 510809, 'rows_removed': 9996, 'pct_removed': 1.92, 'raw_bills': 21593, 'clean_bills': 19330, 'raw_products': 4186, 'clean_products': 3988, 'missing_customer_rows_kept': 130517, 'quantity_cap': 468.0, 'quantity_capped_rows': 510, 'price_cap': 33.29, 'price_capped_rows': 501, 'uk_bills': 17849, 'uk_share_bills_pct': 92.3, 'basket_matrix_shape': [17849, 301], 'frequent_items_in_matrix': 301, 'uk_products_total': 3978}
+
+=== python 03_EDA_Analysis/eda.py ===
+EDA done
+
+=== python 04_Apriori_Algorithm/apriori_analysis.py ===
+17,849 bills x 301 products
+size 2:  45150 candidates ->   95 frequent
+size 3:     73 candidates ->    5 frequent
+size 4:      0 candidates ->    0 frequent
+mlxtend not installed, cross-check skipped
+rules with lift > 1: 220 | strong rules: 75
+size 2:    595 candidates ->    0 frequent
+size 2:   2080 candidates ->    1 frequent
+size 3:      0 candidates ->    0 frequent
+size 2:   9180 candidates ->   14 frequent
+size 3:      2 candidates ->    0 frequent
+size 2:  45150 candidates ->   95 frequent
+size 3:     73 candidates ->    5 frequent
+size 4:      0 candidates ->    0 frequent
+{'baskets': 17849, 'items_in_matrix': 301, 'min_support': 0.02, 'min_confidence': 0.5, 'min_lift': 3.0, 'itemsets_by_size': {1: 301, 2: 95, 3: 5}, 'total_itemsets': 401, 'rules_lift_gt_1': 220, 'strong_rules': 75, 'distinct_strong_groups': 50, 'lift_median_strong': 11.7, 'lift_max_strong': 26.9, 'conf_max_strong': 0.902, 'conf_median_strong': 0.598, 'crosscheck': 'mlxtend not installed, cross-check skipped'}

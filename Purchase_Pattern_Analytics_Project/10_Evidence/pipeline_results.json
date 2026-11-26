@@ -1,0 +1,453 @@
+{
+  "cleaning": {
+    "raw_rows": 520805,
+    "clean_rows": 510809,
+    "rows_removed": 9996,
+    "pct_removed": 1.92,
+    "raw_bills": 21593,
+    "clean_bills": 19330,
+    "raw_products": 4186,
+    "clean_products": 3988,
+    "missing_customer_rows_kept": 130517,
+    "quantity_cap": 468.0,
+    "quantity_capped_rows": 510,
+    "price_cap": 33.29,
+    "price_capped_rows": 501,
+    "uk_bills": 17849,
+    "uk_share_bills_pct": 92.3,
+    "basket_matrix_shape": [
+      17849,
+      301
+    ],
+    "frequent_items_in_matrix": 301,
+    "uk_products_total": 3978
+  },
+  "eda": {
+    "raw_rows": 520805,
+    "raw_cols": 7,
+    "raw_bills": 21593,
+    "raw_products": 4186,
+    "raw_customers": 4289,
+    "raw_countries": 30,
+    "date_min": "2010-12-01 08:26:00",
+    "date_max": "2011-12-09 12:50:00",
+    "raw_duplicates": 5271,
+    "stats": {
+      "Quantity": {
+        "count": 520804,
+        "mean": 10.093,
+        "median": 3.0,
+        "mode": 1.0,
+        "std": 161.266,
+        "min": -9600.0,
+        "q1": 1.0,
+        "q3": 10.0,
+        "max": 80995.0,
+        "skewness": 430.279,
+        "kurtosis": 208347.062
+      },
+      "Price": {
+        "count": 520803,
+        "mean": 3.826,
+        "median": 2.08,
+        "mode": 1.25,
+        "std": 41.947,
+        "min": -11062.06,
+        "q1": 1.25,
+        "q3": 4.13,
+        "max": 13541.33,
+        "skewness": 60.681,
+        "kurtosis": 52758.95
+      }
+    },
+    "missing": {
+      "BillNo": {
+        "missing_count": 0,
+        "missing_percent": 0.0
+      },
+      "Itemname": {
+        "missing_count": 1443,
+        "missing_percent": 0.28
+      },
+      "Quantity": {
+        "missing_count": 1,
+        "missing_percent": 0.0
+      },
+      "Present_Date": {
+        "missing_count": 2,
+        "missing_percent": 0.0
+      },
+      "Price": {
+        "missing_count": 2,
+        "missing_percent": 0.0
+      },
+      "CustomerID": {
+        "missing_count": 133802,
+        "missing_percent": 25.69
+      },
+      "Country": {
+        "missing_count": 2,
+        "missing_percent": 0.0
+      }
+    },
+    "outliers": {
+      "Quantity": {
+        "iqr_lower_fence": -12.5,
+        "iqr_upper_fence": 23.5,
+        "iqr_outliers": 55187,
+        "iqr_outlier_pct": 10.6,
+        "zscore_gt_3": 535,
+        "min": -9600.0,
+        "max": 80995.0
+      },
+      "Price": {
+        "iqr_lower_fence": -3.07,
+        "iqr_upper_fence": 8.45,
+        "iqr_outliers": 36834,
+        "iqr_outlier_pct": 7.07,
+        "zscore_gt_3": 665,
+        "min": -11062.06,
+        "max": 13541.33
+      }
+    },
+    "neg_qty_rows": 1325,
+    "zero_or_neg_price_rows": 2497,
+    "clean_stats": {
+      "Quantity": {
+        "mean": 9.834,
+        "median": 3.0,
+        "std": 26.143,
+        "min": 1.0,
+        "max": 468.0,
+        "mode": 1.0
+      },
+      "Price": {
+        "mean": 3.231,
+        "median": 2.08,
+        "std": 3.415,
+        "min": 0.001,
+        "max": 33.29,
+        "mode": 1.25
+      },
+      "Revenue": {
+        "mean": 18.36,
+        "median": 9.9,
+        "std": 53.979,
+        "min": 0.001,
+        "max": 3814.2,
+        "mode": 15.0
+      }
+    },
+    "top_items_by_bills": {
+      "WHITE HANGING HEART T-LIGHT HOLDER": 2191,
+      "JUMBO BAG RED RETROSPOT": 2053,
+      "REGENCY CAKESTAND 3 TIER": 1897,
+      "PARTY BUNTING": 1646,
+      "LUNCH BAG RED RETROSPOT": 1537,
+      "ASSORTED COLOUR BIRD ORNAMENT": 1427,
+      "SET OF 3 CAKE TINS PANTRY DESIGN": 1336,
+      "PACK OF 72 RETROSPOT CAKE CASES": 1274,
+      "LUNCH BAG SUKI DESIGN": 1270,
+      "LUNCH BAG BLACK SKULL.": 1258
+    },
+    "top_items_by_units": {
+      "PAPER CRAFT , LITTLE BIRDIE": 80995.0,
+      "MEDIUM CERAMIC TOP STORAGE JAR": 77553.0,
+      "WORLD WAR 2 GLIDERS ASSTD DESIGNS": 53703.0,
+      "JUMBO BAG RED RETROSPOT": 47818.0,
+      "WHITE HANGING HEART T-LIGHT HOLDER": 36413.0,
+      "ASSORTED COLOUR BIRD ORNAMENT": 35959.0,
+      "POPCORN HOLDER": 35589.0,
+      "PACK OF 72 RETROSPOT CAKE CASES": 34291.0,
+      "RABBIT NIGHT LIGHT": 30469.0,
+      "MINI PAINT SET VINTAGE": 25661.0
+    },
+    "top_items_by_revenue": {
+      "REGENCY CAKESTAND 3 TIER": 165109.0,
+      "PARTY BUNTING": 96867.0,
+      "WHITE HANGING HEART T-LIGHT HOLDER": 90933.0,
+      "JUMBO BAG RED RETROSPOT": 89969.0,
+      "PAPER CHAIN KIT 50'S CHRISTMAS": 60009.0,
+      "RABBIT NIGHT LIGHT": 54412.0,
+      "CHILLI LIGHTS": 53032.0,
+      "ASSORTED COLOUR BIRD ORNAMENT": 52963.0,
+      "JUMBO BAG PINK POLKADOT": 40608.0,
+      "SPOTTY BUNTING": 40264.0
+    },
+    "basket_size": {
+      "count": 19330.0,
+      "mean": 26.14,
+      "std": 47.39,
+      "min": 1.0,
+      "25%": 6.0,
+      "50%": 15.0,
+      "75%": 29.0,
+      "max": 1107.0
+    },
+    "single_item_bills_pct": 7.7,
+    "uk_bill_share": 92.3,
+    "uk_revenue_share": 87.7,
+    "top_countries_by_bills": {
+      "United Kingdom": 17849,
+      "Germany": 443,
+      "France": 381,
+      "Belgium": 98,
+      "Netherlands": 93
+    },
+    "top_countries_by_revenue": {
+      "United Kingdom": 8223239.0,
+      "Netherlands": 274623.0,
+      "Germany": 205217.0,
+      "France": 182359.0,
+      "Australia": 136120.0
+    },
+    "countries_clean": 30,
+    "monthly": [
+      {
+        "Month": "2010-12",
+        "bills": 1529,
+        "revenue": 743926.0
+      },
+      {
+        "Month": "2011-01",
+        "bills": 1070,
+        "revenue": 542244.0
+      },
+      {
+        "Month": "2011-02",
+        "bills": 1018,
+        "revenue": 456011.0
+      },
+      {
+        "Month": "2011-03",
+        "bills": 1409,
+        "revenue": 646588.0
+      },
+      {
+        "Month": "2011-04",
+        "bills": 1218,
+        "revenue": 484849.0
+      },
+      {
+        "Month": "2011-05",
+        "bills": 1643,
+        "revenue": 705977.0
+      },
+      {
+        "Month": "2011-06",
+        "bills": 1491,
+        "revenue": 661656.0
+      },
+      {
+        "Month": "2011-07",
+        "bills": 1419,
+        "revenue": 636915.0
+      },
+      {
+        "Month": "2011-08",
+        "bills": 1311,
+        "revenue": 688367.0
+      },
+      {
+        "Month": "2011-09",
+        "bills": 1771,
+        "revenue": 950799.0
+      },
+      {
+        "Month": "2011-10",
+        "bills": 1955,
+        "revenue": 1046723.0
+      },
+      {
+        "Month": "2011-11",
+        "bills": 2695,
+        "revenue": 1390724.0
+      },
+      {
+        "Month": "2011-12",
+        "bills": 801,
+        "revenue": 423424.0
+      }
+    ],
+    "peak_month_bills": "2011-11",
+    "peak_month_revenue": "2011-11",
+    "weekday_bills": {
+      "Monday": 2987.0,
+      "Tuesday": 3446.0,
+      "Wednesday": 3596.0,
+      "Thursday": 4120.0,
+      "Friday": 3014.0,
+      "Sunday": 2167.0
+    },
+    "no_trade_days": [
+      "Saturday"
+    ],
+    "busiest_weekday": "Thursday",
+    "quietest_weekday": "Sunday",
+    "peak_hour": 12,
+    "hour_bills": {
+      "6": 1,
+      "7": 26,
+      "8": 532,
+      "9": 1438,
+      "10": 2262,
+      "11": 2323,
+      "12": 3139,
+      "13": 2680,
+      "14": 2353,
+      "15": 2281,
+      "16": 1303,
+      "17": 644,
+      "18": 190,
+      "19": 140,
+      "20": 18
+    },
+    "share_bills_10_to_15": 77.8,
+    "xmas_share_by_month": {
+      "2010-12": 37.9,
+      "2011-01": 8.3,
+      "2011-02": 5.6,
+      "2011-03": 4.6,
+      "2011-04": 3.4,
+      "2011-05": 3.6,
+      "2011-06": 6.8,
+      "2011-07": 12.7,
+      "2011-08": 20.7,
+      "2011-09": 40.2,
+      "2011-10": 52.7,
+      "2011-11": 58.1,
+      "2011-12": 51.7
+    }
+  },
+  "apriori": {
+    "baskets": 17849,
+    "items_in_matrix": 301,
+    "min_support": 0.02,
+    "min_confidence": 0.5,
+    "min_lift": 3.0,
+    "itemsets_by_size": {
+      "1": 301,
+      "2": 95,
+      "3": 5
+    },
+    "total_itemsets": 401,
+    "rules_lift_gt_1": 220,
+    "strong_rules": 75,
+    "distinct_strong_groups": 50,
+    "lift_median_strong": 11.7,
+    "lift_max_strong": 26.9,
+    "conf_max_strong": 0.902,
+    "conf_median_strong": 0.598,
+    "crosscheck": "mlxtend gives 401 itemsets, mine gives 401; identical = True",
+    "sensitivity": [
+      {
+        "min_support": 0.05,
+        "items_above_support": 35,
+        "frequent_itemsets": 35,
+        "itemsets_with_2_plus_items": 0
+      },
+      {
+        "min_support": 0.04,
+        "items_above_support": 65,
+        "frequent_itemsets": 66,
+        "itemsets_with_2_plus_items": 1
+      },
+      {
+        "min_support": 0.03,
+        "items_above_support": 136,
+        "frequent_itemsets": 150,
+        "itemsets_with_2_plus_items": 14
+      },
+      {
+        "min_support": 0.02,
+        "items_above_support": 301,
+        "frequent_itemsets": 401,
+        "itemsets_with_2_plus_items": 100
+      }
+    ],
+    "top_rules": [
+      {
+        "antecedents_str": "WOODEN STAR CHRISTMAS SCANDINAVIAN",
+        "consequents_str": "WOODEN HEART CHRISTMAS SCANDINAVIAN",
+        "support": 0.0206,
+        "confidence": 0.7683,
+        "lift": 26.9407
+      },
+      {
+        "antecedents_str": "GREEN REGENCY TEACUP AND SAUCER, ROSES REGENCY TEACUP AND SAUCER",
+        "consequents_str": "PINK REGENCY TEACUP AND SAUCER",
+        "support": 0.0274,
+        "confidence": 0.7016,
+        "lift": 17.9148
+      },
+      {
+        "antecedents_str": "GREEN REGENCY TEACUP AND SAUCER",
+        "consequents_str": "PINK REGENCY TEACUP AND SAUCER",
+        "support": 0.0321,
+        "confidence": 0.6175,
+        "lift": 15.7668
+      },
+      {
+        "antecedents_str": "DOLLY GIRL LUNCH BOX",
+        "consequents_str": "SPACEBOY LUNCH BOX",
+        "support": 0.0238,
+        "confidence": 0.6083,
+        "lift": 15.5335
+      },
+      {
+        "antecedents_str": "REGENCY CAKESTAND 3 TIER, ROSES REGENCY TEACUP AND SAUCER",
+        "consequents_str": "GREEN REGENCY TEACUP AND SAUCER",
+        "support": 0.02,
+        "confidence": 0.7898,
+        "lift": 15.1913
+      },
+      {
+        "antecedents_str": "WOODLAND CHARLOTTE BAG",
+        "consequents_str": "STRAWBERRY CHARLOTTE BAG",
+        "support": 0.0209,
+        "confidence": 0.5493,
+        "lift": 14.591
+      },
+      {
+        "antecedents_str": "ROSES REGENCY TEACUP AND SAUCER",
+        "consequents_str": "PINK REGENCY TEACUP AND SAUCER",
+        "support": 0.0304,
+        "confidence": 0.5687,
+        "lift": 14.5226
+      },
+      {
+        "antecedents_str": "GARDENERS KNEELING PAD CUP OF TEA",
+        "consequents_str": "GARDENERS KNEELING PAD KEEP CALM",
+        "support": 0.0303,
+        "confidence": 0.7213,
+        "lift": 14.3375
+      },
+      {
+        "antecedents_str": "CHARLOTTE BAG PINK POLKADOT",
+        "consequents_str": "STRAWBERRY CHARLOTTE BAG",
+        "support": 0.0202,
+        "confidence": 0.5388,
+        "lift": 14.3112
+      },
+      {
+        "antecedents_str": "RED RETROSPOT CHARLOTTE BAG",
+        "consequents_str": "CHARLOTTE BAG PINK POLKADOT",
+        "support": 0.0267,
+        "confidence": 0.5295,
+        "lift": 14.1054
+      }
+    ],
+    "top_rules_plain": [
+      "Of the bills that contain Wooden Star Christmas Scandinavian, 77% also contain Wooden Heart Christmas Scandinavian. That is 26.9 times more often than normal (2.9% of all bills contain it). The two appear together on 2.1% of all UK bills.",
+      "Of the bills that contain Green Regency Teacup And Saucer, Roses Regency Teacup And Saucer, 70% also contain Pink Regency Teacup And Saucer. That is 17.9 times more often than normal (3.9% of all bills contain it). The two appear together on 2.7% of all UK bills.",
+      "Of the bills that contain Green Regency Teacup And Saucer, 62% also contain Pink Regency Teacup And Saucer. That is 15.8 times more often than normal (3.9% of all bills contain it). The two appear together on 3.2% of all UK bills.",
+      "Of the bills that contain Dolly Girl Lunch Box, 61% also contain Spaceboy Lunch Box. That is 15.5 times more often than normal (3.9% of all bills contain it). The two appear together on 2.4% of all UK bills.",
+      "Of the bills that contain Regency Cakestand 3 Tier, Roses Regency Teacup And Saucer, 79% also contain Green Regency Teacup And Saucer. That is 15.2 times more often than normal (5.2% of all bills contain it). The two appear together on 2.0% of all UK bills.",
+      "Of the bills that contain Woodland Charlotte Bag, 55% also contain Strawberry Charlotte Bag. That is 14.6 times more often than normal (3.8% of all bills contain it). The two appear together on 2.1% of all UK bills.",
+      "Of the bills that contain Roses Regency Teacup And Saucer, 57% also contain Pink Regency Teacup And Saucer. That is 14.5 times more often than normal (3.9% of all bills contain it). The two appear together on 3.0% of all UK bills.",
+      "Of the bills that contain Gardeners Kneeling Pad Cup Of Tea, 72% also contain Gardeners Kneeling Pad Keep Calm. That is 14.3 times more often than normal (5.0% of all bills contain it). The two appear together on 3.0% of all UK bills.",
+      "Of the bills that contain Charlotte Bag Pink Polkadot, 54% also contain Strawberry Charlotte Bag. That is 14.3 times more often than normal (3.8% of all bills contain it). The two appear together on 2.0% of all UK bills.",
+      "Of the bills that contain Red Retrospot Charlotte Bag, 53% also contain Charlotte Bag Pink Polkadot. That is 14.1 times more often than normal (3.8% of all bills contain it). The two appear together on 2.7% of all UK bills."
+    ]
+  }
+}
